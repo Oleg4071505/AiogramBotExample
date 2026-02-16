@@ -1,26 +1,26 @@
-# sessions/
-# secrets/
-# .env
-# .env.*
-# .venv/
-# venv/
-# ENV/
-# __pycache__/
-# *.py[cod]
-# *$py.class
-# .idea/
-# .vscode/
-# *.swp
-# *.swo
-# out/
-# tmp/
-# *.log
-# *.tmp
-# *.bak
-# dist/
-# build/
-# *.egg-info/
-# *.egg
-# test_data/
-# test.py
-# migration/
+sessions/
+secrets/
+.env
+.env.*
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.idea/
+.vscode/
+*.swp
+*.swo
+out/
+tmp/
+*.log
+*.tmp
+*.bak
+dist/
+build/
+*.egg-info/
+*.egg
+test_data/
+test.py
+migration/
